@@ -1,6 +1,6 @@
 # Yume
 
-Public academic release and reproducibility repository for **Yume / YumeMind** research.
+Public academic release and reproducibility repository for **Yume** research.
 
 > 本仓库为公开学术发布仓库，用于存放已发布论文的复现代码、评测协议、配置文件、汇总结果表及外部权重校验清单。
 
@@ -40,7 +40,7 @@ Every reproduction package published in this repository aims to satisfy:
 
 ## Author & Citation
 
-- **Author**: Senanana ([ORCID: 0009-0004-0003-9607](https://orcid.org/0009-0004-0003-9607))
+- **Author**: Nana Sena ([ORCID: 0009-0004-0003-9607](https://orcid.org/0009-0004-0003-9607))
 - **Citation**: See [CITATION.cff](CITATION.cff) for repository-level citation metadata, or use the paper-specific BibTeX block inside each package under `papers/<paper-slug>/README.md`.
 
 ## License
