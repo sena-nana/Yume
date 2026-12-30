@@ -1,0 +1,34 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Model weights & checkpoints (host externally with SHA-256 manifests)
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Experiment runs & temporary outputs
+runs/
+outputs/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

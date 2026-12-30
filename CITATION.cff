@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "Yume: Public Academic Release and Reproducibility Repository"
+message: "If you use code, protocols, or artifacts from this repository, please cite the corresponding paper or this repository."
+type: software
+authors:
+  - name: "Senanana"
+    orcid: "https://orcid.org/0009-0004-0003-9607"
+repository-code: "https://github.com/sena-nana/Yume"
+license: MIT
